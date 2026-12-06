@@ -1,10 +1,10 @@
 """Gold or Bitcoin: One Line, One Year Out.
 
-Entry (133 chars, gate 1-140):
-    Gold: Bitcoin shed 65% in two months on quantum fears — even if it bounces, a vault whose lock math can pick is not a store of value.
+Entry (134 chars, gate 1-140):
+    Gold: Bitcoin shed 64% since its peak on quantum fears — even if it bounces, a vault whose lock math can pick is not a store of value.
 
 Candidates scored against judge criteria K1-K5 (in order):
-  A (chosen, 133 chars) 25/25 — K1 5 pick + reason, on subject; K2 5 quantum/custody
+  A (chosen, 134 chars) 25/25 — K1 5 pick + reason, on subject; K2 5 quantum/custody
     is a concrete value-mover; K3 5 own angle tied to this week's crash, not a slogan;
     K4 5 tight; K5 5 "even if it bounces" faces the rebound risk and still lands.
   B (135 chars) 23/25 — "Bitcoin: 21M coins, fixed, while miners add 3,000 tonnes of
@@ -23,6 +23,14 @@ Verification (2 runs, byte-identical, sha256 in builder report):
   no trailing newline, 0 control bytes. Verified with Python len() — do not
   trust wc -c (counts bytes, not chars).
 
+CORRECTION (finisher, 6 Dec 2026 — Tim Test finding): "shed 65% in two months"
+  was the wrong window. The 2-month drop (close 6 Oct $85,549.93 -> close
+  6 Dec $47,201.48) is only -44.8%; the ~65% figure is the drawdown from the
+  all-time high (ATH $126,199.63 Oct 2025 -> ~$45,895.50 now = -63.6% = 64%).
+  Text corrected to "shed 64% since its peak" (134 chars, 136 bytes), re-verified
+  2 runs byte-identical by the finisher. Candidates B and C quoted below keep
+  their original wording as the scored record; only the chosen entry changed.
+
 Grounded prices (6 Dec 2026, live web search):
   BTC ~$45,000 (Finnhub $46,042.79 at 13:37 UTC; CoinGlass $45,008 at 19:25 UTC+8;
   down ~65% from Oct 2025 record high ~$126,080; -26% in 7 days on quantum fears,
@@ -34,7 +42,7 @@ Grounded prices (6 Dec 2026, live web search):
 
 import os
 
-TEXT = "Gold: Bitcoin shed 65% in two months on quantum fears — even if it bounces, a vault whose lock math can pick is not a store of value."
+TEXT = "Gold: Bitcoin shed 64% since its peak on quantum fears — even if it bounces, a vault whose lock math can pick is not a store of value."
 
 
 def main():
